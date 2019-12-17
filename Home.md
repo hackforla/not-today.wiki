@@ -1,1 +1,2 @@
-Padlet mood board [here](https://padlet.com/jacquelincoronilla/p8w2nm20ryqp)
+- [Mood board](https://padlet.com/jacquelincoronilla/p8w2nm20ryqp)
+- [References, like links, research papers](https://padlet.com/jacquelincoronilla/t1swt83tpc0u)
