@@ -15,7 +15,7 @@ To create a page:
 1. Navigate to the `docs` directory and click the `Create new file` button. 
 2. Then you should name your file. Be sure to include the `.md` extension, e.g. `my-file.md`.
 3. Once you've named the file, you can enter the content of the file. Do this in markdown. During this process you can see generally what the file will look like by clicking the `preview` tab. Keep in mind, however, that this will display the page without the theme we've selected for the site. You will only see the page wrapped in it's theme once you've saved it.
-4. Once you've finished creating the content, click the `Commit new file` button at the bottom of the page. Once you've done this the new file will be active. Since github creates an `html` file from the `md` file, the new file can be viewed at `https://not-today.app/[whatever-you-named-the-file].html`.
+4. Once you've finished creating the content, click the `Commit new file` button at the bottom of the page. Once you've done this the new file will be active. Since github creates an `html` file from the `md` file, the webpage can be viewed at `https://not-today.app/[whatever-you-named-the-file].html`.
 
 ### Editing a page
 
